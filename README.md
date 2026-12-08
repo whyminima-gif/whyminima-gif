@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="645562927880463467.jpg" alt="Anime Banner" width="100%" height="250" style="object-fit: cover; border-radius: 10px;"/>
   
   <h1>⛩️ Hi 👋, I'm Kushal Gupta ⛩️</h1>
   <h3><i>Forging code, mastering the frontend arts</i></h3>
